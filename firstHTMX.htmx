@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AIChainnerLabs</title>
+
+<script src="https://unpkg.com/htmx.org@1.9.10"></script>
+
+<style>
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #0b1020;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #111833;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #9ca3af;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #22d3ee;
+}
+
+.container {
+  padding: 40px;
+  min-height: 70vh;
+}
+
+.card {
+  background: #111833;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  background: #1e293b;
+  border: none;
+  color: white;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  background: #0a0f1f;
+  padding-top: 40px;
+  border-top: 1px solid #1e293b;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 0 40px;
+}
+
+.footer h2 { color: #22d3ee; }
+.footer h4 { color: #e5e7eb; }
+.footer p, .footer a {
+  color: #9ca3af;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #22d3ee;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1e293b;
+  margin-top: 30px;
+  color: #6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div><strong>AIChainnerLabs</strong></div>
+
+  <nav>
+    <a hx-get="http://localhost:5000/home" hx-target="#content" hx-swap="innerHTML">Home</a>
+    <a hx-get="http://localhost:5000/about" hx-target="#content" hx-swap="innerHTML">About</a>
+    <a hx-get="http://localhost:5000/tech" hx-target="#content" hx-swap="innerHTML">Tech</a>
+    <a hx-get="http://localhost:5000/services" hx-target="#content" hx-swap="innerHTML">Services</a>
+    <a hx-get="http://localhost:5000/projects" hx-target="#content" hx-swap="innerHTML">Projects</a>
+    <a hx-get="http://localhost:5000/contact" hx-target="#content" hx-swap="innerHTML">Contact</a>
+    <a hx-get="http://localhost:5000/signup" hx-target="#content" hx-swap="innerHTML">Sign Up</a>
+    <a hx-get="http://localhost:5000/login" hx-target="#content" hx-swap="innerHTML">Login</a>
+  </nav>
+</header>
+
+<!-- MAIN CONTENT LOADED FROM SERVER -->
+<div id="content" class="container">
+  <h1>Loading...</h1>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h2>AIChainnerLabs</h2>
+      <p>Building AI + Blockchain systems.</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <a hx-get="http://localhost:5000/home" hx-target="#content" hx-swap="innerHTML">Home</a><br/>
+      <a hx-get="http://localhost:5000/about" hx-target="#content" hx-swap="innerHTML">About</a><br/>
+      <a hx-get="http://localhost:5000/services" hx-target="#content" hx-swap="innerHTML">Services</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Pakistan</p>
+      <p>info@aichainnerlabs.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 AIChainnerLabs
+  </div>
+</footer>
+
+<!-- optional initial content -->
+<script>
+document.getElementById("content").innerHTML =
+  `<h1>Welcome</h1><div class="card">AI + Blockchain Future</div>`;
+</script>
+
+</body>
+</html>

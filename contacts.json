@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Ali Khan",
+    "email": "ali.khan@example.com",
+    "message": "Hello, I need help with my account.",
+    "timestamp": "2026-05-06T10:15:00.000Z"
+  },
+  {
+    "name": "Sara Ahmed",
+    "email": "sara.ahmed@example.com",
+    "message": "Great website, loved the UI!",
+    "timestamp": "2026-05-06T10:20:00.000Z"
+  },
+  {
+    "name": "Usman Tariq",
+    "email": "usman.tariq@example.com",
+    "message": "Can you add dark mode?",
+    "timestamp": "2026-05-06T10:25:00.000Z"
+  },
+  {
+    "name": "Ayesha Malik",
+    "email": "ayesha.malik@example.com",
+    "message": "I found a bug in the contact form.",
+    "timestamp": "2026-05-06T10:30:00.000Z"
+  },
+  {
+    "name": "Hassan Raza",
+    "email": "hassan.raza@example.com",
+    "message": "How do I reset my password?",
+    "timestamp": "2026-05-06T10:35:00.000Z"
+  },
+  {
+    "name": "Fatima Noor",
+    "email": "fatima.noor@example.com",
+    "message": "Please add more features to dashboard.",
+    "timestamp": "2026-05-06T10:40:00.000Z"
+  },
+  {
+    "name": "Bilal Javed",
+    "email": "bilal.javed@example.com",
+    "message": "Everything is working fine, thanks!",
+    "timestamp": "2026-05-06T10:45:00.000Z"
+  },
+  {
+    "id": 1778088011201,
+    "name": "basit",
+    "email": "basit1857msse@gmail.com",
+    "message": "I have headache",
+    "time": "2026-05-06T17:20:11.201Z"
+  }
+]
